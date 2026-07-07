@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AP Agro Cloud</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+<style> .card-dashboard { min-height: 160px; } </style>
+
+</head>
+
+<body>
+
+<div class="container-fluid">
+
+<div class="row">
+
+<!-- MENU LATERAL -->
+
+<div class="col-md-2 bg-success text-white min-vh-100 p-3">
+
+
+    <h3 class="mb-4">
+        🌱 AP Agro Cloud
+    </h3>
+
+
+    <div class="nav flex-column">
+
+
+        <a class="nav-link text-white" href="/">
+            Dashboard
+        </a>
+
+
+        <a class="nav-link text-white" href="/clientes">
+            Clientes
+        </a>
+
+
+        <a class="nav-link text-white" href="#">
+            Fazendas
+        </a>
+
+
+        <a class="nav-link text-white" href="#">
+            Talhões
+        </a>
+
+
+        <a class="nav-link text-white" href="/mapa">
+            Mapas
+        </a>
+
+
+        <a class="nav-link text-white" href="#">
+            Análises
+        </a>
+
+
+        <a class="nav-link text-white" href="#">
+            Recomendações
+        </a>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- CONTEÚDO PRINCIPAL -->
+
+
+<div class="col-md-10 p-4">
+
+
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+
+        <h2>
+            Dashboard
+        </h2>
+
+
+        <h5>
+            Marcelo
+        </h5>
+
+
+    </div>
+
+
+
+
+
+
+    <!-- CARDS DO DASHBOARD -->
+
+
+    <div class="row g-4 align-items-stretch">
+
+
+
+
+
+        <!-- CLIENTES -->
+
+
+        <div class="col-md-3">
+
+
+            <div class="card shadow border-0 h-100 card-dashboard">
+
+
+                <div class="card-body">
+
+
+                    <h5 class="card-title">
+                        Clientes
+                    </h5>
+
+
+                    <h1 class="text-success">
+                        {{ clientes }}
+                    </h1>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- FAZENDAS -->
+
+
+        <div class="col-md-3">
+
+
+            <div class="card shadow border-0 h-100 card-dashboard">
+
+
+                <div class="card-body">
+
+
+                    <h5 class="card-title">
+                        Fazendas
+                    </h5>
+
+
+                    <h1 class="text-success">
+                        {{ fazendas }}
+                    </h1>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- TALHÕES -->
+
+
+        <div class="col-md-3">
+
+
+            <div class="card shadow border-0 h-100 card-dashboard">
+
+
+                <div class="card-body">
+
+
+                    <h5 class="card-title">
+                        Talhões
+                    </h5>
+
+
+                    <h1 class="text-success">
+                        {{ talhoes }}
+                    </h1>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- ÁREA TOTAL -->
+
+
+        <div class="col-md-3">
+
+
+            <div class="card shadow border-0 h-100 card-dashboard">
+
+
+                <div class="card-body">
+
+
+                    <h5 class="card-title">
+                        Área Total
+                    </h5>
+
+
+                    <h1 class="text-success">
+                        {{ area }} ha
+                    </h1>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
